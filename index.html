@@ -1,0 +1,126 @@
+<!-- Background Elements -->
+    <div class="fixed inset-0 z-0 pointer-events-none bg-night-sky overflow-hidden">
+        <div class="star top-[10%] left-[15%] w-6 h-6" style="animation-duration: 3s;">★</div>
+        <div class="star top-[25%] right-[20%] w-4 h-4" style="animation-duration: 4s;">★</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="relative z-10 w-full max-w-4xl px-4 py-12 md:py-20 flex flex-col gap-10">
+        
+        <!-- Header Section -->
+        <header class="text-center relative mb-6">
+            <!-- Badges (ปุ่มกลมเล็กๆ ด้านบน) -->
+            <div class="flex justify-center gap-2 mb-4">
+                <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] flex items-center gap-2">
+                    <span class="badge-mini status-online"></span> OPEN SERVICE
+                </span>
+                <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px]">PREMIUM WEB</span>
+            </div>
+
+            <h1 class="font-cinzel text-5xl md:text-7xl font-bold tracking-widest text-gradient-blue drop-shadow-lg mb-2">
+                PINKJUJAPIPI
+            </h1>
+            <h2 class="font-mitr text-xl text-astro-text mt-1 opacity-90">ร้านจูรับทำเว็บครบวงจรนะแม่น้า⭐️</h2>
+            
+            <!-- Status Bar (แถบเช็คคิวงาน) -->
+            <div class="mt-8 max-w-xs mx-auto glass-panel p-4 rounded-xl">
+                <div class="flex justify-between text-xs mb-1">
+                    <span>Queue Status (คิวงานวันนี้)</span>
+                    <span class="text-astro-gold">65%</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+
+            <!-- ปุ่มเช็คคิวงานแบบเส้นประ -->
+            <div class="mt-6">
+                <button class="dashed-button px-6 py-2 rounded-lg text-sm text-astro-gold">
+                    ⚡ เช็คคิวงานด่วน คลิก
+                </button>
+            </div>
+        </header>
+
+        <!-- 1. Services -->
+        <section class="glass-panel p-8">
+            <div class="flex items-center gap-4 mb-8 justify-center">
+                <h3 class="font-cinzel text-2xl text-astro-gold font-bold tracking-widest">OUR SERVICES</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/10 text-center hover:bg-white/10 transition-all">
+                    <div class="text-3xl mb-2">💻</div>
+                    <div class="text-lg font-medium">เว็บแอพพรีเมียม</div>
+                </div>
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/10 text-center hover:bg-white/10 transition-all">
+                    <div class="text-3xl mb-2">🎮</div>
+                    <div class="text-lg font-medium">เว็บรับเติมเกมส์</div>
+                </div>
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/10 text-center hover:bg-white/10 transition-all">
+                    <div class="text-3xl mb-2">🎨</div>
+                    <div class="text-lg font-medium">เว็บรับทำป้าย</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Portfolio Links -->
+        <section class="glass-panel p-8">
+            <h3 class="font-cinzel text-xl text-astro-gold font-bold mb-6 text-center">PORTFOLIO (ตัวอย่างงาน)</h3>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                <a href="https://julie-vwb.github.io/pinkjulie-land/" class="text-xs p-2 bg-white/5 rounded border border-white/10 hover:text-astro-gold">Pinkjulie Land</a>
+                <a href="https://julie-vwb.github.io/mahatep-shop/" class="text-xs p-2 bg-white/5 rounded border border-white/10 hover:text-astro-gold">Mahatep Shop</a>
+                <a href="https://julie-vwb.github.io/cxllmestore-shop/" class="text-xs p-2 bg-white/5 rounded border border-white/10 hover:text-astro-gold">Cxllmestore</a>
+                <a href="https://julie-vwb.github.io/cooper-shop/" class="text-xs p-2 bg-white/5 rounded border border-white/10 hover:text-astro-gold">Cooper Shop</a>
+                <a href="https://julie-vwb.github.io/babybear-design/" class="text-xs p-2 bg-white/5 rounded border border-white/10 hover:text-astro-gold">Babybear</a>
+                <a href="https://julie-vwb.github.io/tanewcutie-design/" class="text-xs p-2 bg-white/5 rounded border border-white/10 hover:text-astro-gold">Tanewcutie</a>
+            </div>
+            <p class="text-center mt-4 text-xs opacity-50">และผลงานอื่นๆ อีกมากมายในเครือ</p>
+        </section>
+
+        <!-- 3. Ordering Process -->
+        <section class="glass-panel p-8 bg-gradient-to-br from-indigo-900/40 to-purple-900/40">
+            <h3 class="font-cinzel text-2xl text-astro-gold font-bold text-center mb-8">HOW TO ORDER</h3>
+            <div class="space-y-4">
+                <div class="flex items-center gap-4 p-4 bg-black/20 rounded-xl">
+                    <div class="w-8 h-8 rounded-full bg-astro-gold text-black flex items-center justify-center font-bold">1</div>
+                    <p class="text-sm">กรอกฟอร์ม เขียนรายละเอียดร้านค้า</p>
+                </div>
+                <div class="flex items-center gap-4 p-4 bg-black/20 rounded-xl">
+                    <div class="w-8 h-8 rounded-full bg-astro-gold text-black flex items-center justify-center font-bold">2</div>
+                    <p class="text-sm">ใส่ลิงก์ ตัวอย่างงาน / แนบโลโก้</p>
+                </div>
+                <div class="flex items-center gap-4 p-4 bg-black/20 rounded-xl">
+                    <div class="w-8 h-8 rounded-full bg-astro-gold text-black flex items-center justify-center font-bold">3</div>
+                    <p class="text-sm">ส่งงานให้เช็ค แจ้งยอด และชำระเงิน</p>
+                </div>
+                <div class="flex items-center gap-4 p-4 bg-black/20 rounded-xl">
+                    <div class="w-8 h-8 rounded-full bg-astro-gold text-black flex items-center justify-center font-bold">4</div>
+                    <p class="text-sm">รอรับลิงก์ได้เลยค่า (4-8 ชม.)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Rules -->
+        <section class="glass-panel p-8 border-red-500/20">
+            <h3 class="font-mitr text-xl text-red-400 font-bold mb-4 flex items-center gap-2">
+                📍 กฎของร้าน 📍
+            </h3>
+            <ul class="space-y-2 text-sm opacity-80">
+                <li>• โอนเงินแล้วไม่คืนเงินทุกกรณี</li>
+                <li>• ยกเลิกงานหลังเริ่มแล้ว คืนเงิน 50%</li>
+                <li>• ยกเลิกหลังเช็คงาน = ไม่คืนเงินและส่งงานปกติ</li>
+                <li class="text-astro-gold mt-4 font-bold">* งานเร่ง คิดราคา 2 เท่าของปกติ</li>
+            </ul>
+        </section>
+
+        <!-- Footer / Contact -->
+        <footer class="mt-8 mb-12 flex flex-col items-center gap-6">
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://www.facebook.com/profile.php?id=61554192600355" target="_blank" class="px-8 py-3 bg-blue-600 hover:bg-blue-700 rounded-full transition-all shadow-lg">Facebook</a>
+                <a href="https://line.me/ti/p/LfBtdhlrVa" target="_blank" class="px-8 py-3 bg-green-600 hover:bg-green-700 rounded-full transition-all shadow-lg">Line Official</a>
+            </div>
+            <p class="text-[10px] opacity-30 uppercase tracking-[0.2em]">© pinkjujapipi web studio 2024</p>
+        </footer>
+    </main>
+</body>
+</html>
